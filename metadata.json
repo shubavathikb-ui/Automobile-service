@@ -1,0 +1,6 @@
+{
+  "name": "XYZ Automobile Service Centre",
+  "description": "Luxury automotive care, car wash, interior detailing, paint protection, and online service reservations in Chikkamagaluru, Karnataka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
